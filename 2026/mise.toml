@@ -1,0 +1,2 @@
+[tools]
+"github:c3lang/c3c" = { version = "0.8.6" }
