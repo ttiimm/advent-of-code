@@ -17,7 +17,7 @@ fn int compare_counts(Entry{int, int} a, Entry{int, int} b)
 
 fn int main()
 {
-	char[]? input = file::load_temp("input/day01/input.txt");
+	char[]? input = file::load_temp("input/day01.txt");
 
     if (catch err = input)
     {
